@@ -5,4 +5,4 @@ cleanup:
   removeEnvs: ""  # 환경 목록의 변경은 Git의 argocd/applicationset.yaml에서 관리
 
 image:
-  tag: "4926b18855e40f813d7cbb0a0abd311ba8578224"
+  tag: "657c31dce5eb8f1be6bf8e1b7fdcec62c4b1cfb1"

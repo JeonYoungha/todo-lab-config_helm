@@ -6,7 +6,7 @@ cleanup:
 
 image:
   repository: asia-northeast3-docker.pkg.dev/project-59a7beee-346b-4def-852/yongha-repo/todo-gemini-agent-workflow
-  tag: "4926b18855e40f813d7cbb0a0abd311ba8578224"
+  tag: "657c31dce5eb8f1be6bf8e1b7fdcec62c4b1cfb1"
 
 service:
   type: LoadBalancer           # 외부 IP (HTTP 80)
